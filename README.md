@@ -26,24 +26,24 @@ I love building modern web applications, solving DSA problems, and exploring AI 
 
 ## 🚀 Featured Projects
 
-### 🤖 AI Chat App
-**Tech Stack:** React • Express.js • OpenAI API
+### 🩺 Doctor247
+A full-stack healthcare platform for booking online doctor consultations and managing appointments.
 
-An AI-powered chatbot that provides intelligent conversations using the OpenAI API with a responsive React frontend and Express backend.
-
----
-
-### 🎓 Education Platform (Frontend)
-**Tech Stack:** React • Vite • Tailwind CSS
-
-A modern and responsive education platform inspired by Udemy and Coursera, featuring an attractive UI and smooth user experience.
+[Visit Doctor247](https://doctor247.onrender.com) • [Source Code](https://github.com/MdHussain22/Doctor247)
 
 ---
 
-### 🕌 Zakat Calculator
-**Tech Stack:** React • JavaScript • Tailwind CSS
+### 🤖 Looma Agents
+A personal automation platform with agents for inbox monitoring, follow-up tracking, reminders, and more.
 
-A responsive web application that calculates Zakat accurately according to Islamic guidelines with a clean and simple interface.
+[Visit Looma](https://looma-agents.onrender.com) • [Source Code](https://github.com/MdHussain22/Looma)
+
+---
+
+### 🩸 BloodLink
+A community demo connecting potential blood donors with local blood requests.
+
+[Visit BloodLink](https://bloodlink-hussain.onrender.com) • [Source Code](https://github.com/MdHussain22/BloodLink)
 
 ---
 
